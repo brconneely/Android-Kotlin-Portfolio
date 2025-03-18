@@ -1,4 +1,4 @@
-# Birthday Greeting Card
+gitq# Birthday Greeting Card
 
 URL of codelabs example:
 
@@ -24,7 +24,7 @@ https://developer.android.com/codelabs/basic-android-kotlin-compose-add-images#0
 ---
 ***Folder Explanation***
 
-REQUIRED WORK
+REQUIRED WORK:
 
 Please make sure that you have a commit point that matches the end of the exercise and will produce the following 
 screenshot. (The words can be changed)
@@ -41,5 +41,5 @@ is a commit point.
 
 ---
 ### Please use the Discussion Forum on the VLE for questions. ###
-
+---
 
