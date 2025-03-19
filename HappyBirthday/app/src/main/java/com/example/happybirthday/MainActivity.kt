@@ -1,5 +1,5 @@
 package com.example.happybirthday
-
+import androidx.compose.ui.graphics.Color
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -49,27 +49,29 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
     Column (
-        verticalArrangement = Arrangement.Center,
+        verticalArrangement = Arrangement.Bottom,
         modifier = modifier
     ) {
         Text(
             text = message,
-            fontSize = 100.sp,
-            lineHeight = 116.sp,
-            textAlign = TextAlign.Center
+            fontSize = 80.sp,
+            lineHeight = 90.sp,
+            textAlign = TextAlign.Center,
+            color = Color.White
         )
         Text(
             text = from,
-            fontSize = 36.sp,
+            fontSize = 22.sp,
             modifier = Modifier
                 .padding(16.dp)
-                .align(alignment = Alignment.CenterHorizontally)
+                .align(alignment = Alignment.CenterHorizontally),
+            color = Color.Black
         )
     }
 }
 @Composable
 fun GreetingImage(message: String, from: String, modifier: Modifier = Modifier) {
-    val image = painterResource(R.drawable.androidparty)
+    val image = painterResource(R.drawable.christmastree)
     Box(modifier) {
         Image(
             painter = image,
