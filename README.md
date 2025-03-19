@@ -6,7 +6,7 @@
 ## STUDENT ID: 33612241
 
 By submitting this work you are confirming that the work in this repo is your own, with all credit given to any sources of help. 
-Such sources might include software tools, internet tutorials/references, AI.
+Such sources might include software tools, internet tugit logtorials/references, AI.
 
 #### PLEASE FILL IN TABLE WITH ALL SOURCES ####
 (sample entries provided)
