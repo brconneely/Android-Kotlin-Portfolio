@@ -16,7 +16,7 @@ Include the provided question for your exercise and your answer in the space pro
 
 |   **First Part ${\color{green}-- todo}$**    |    **Extension ${\color{green}-- todo}$**    |
 |:--------------------------------------------:|:--------------------------------------------:|
-| ![birthday part 1](./images/happybirthday.png) | ![birthday part 2](./images/placeholder.jpg) |
+| ![birthday part 1](./images/happybirthday.png) | ![birthday part 2](./images/happybirthdayextension.png) |
 
 
 #### Question ####
