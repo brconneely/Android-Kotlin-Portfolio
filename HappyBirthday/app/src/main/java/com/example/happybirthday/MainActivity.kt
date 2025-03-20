@@ -25,6 +25,11 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Box
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.res.fontResource
+
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -46,29 +51,42 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+val yellowtailFontFamily = FontFamily(
+    Font(R.font.yellowtail)
+)
+
 @Composable
 fun GreetingText(message: String, from: String, modifier: Modifier = Modifier) {
     Column (
         verticalArrangement = Arrangement.Bottom,
         modifier = modifier
+
     ) {
         Text(
             text = message,
             fontSize = 80.sp,
             lineHeight = 90.sp,
             textAlign = TextAlign.Center,
-            color = Color.White
+            color = Color.White,
+            fontStyle = FontStyle.Italic,
+            fontFamily = yellowtailFontFamily
         )
         Text(
             text = from,
             fontSize = 22.sp,
-            modifier = Modifier
-                .padding(16.dp)
-                .align(alignment = Alignment.CenterHorizontally),
-            color = Color.Black
+            modifier = Modifier.padding(16.dp).
+            align(alignment = Alignment.CenterHorizontally),
+            color = Color.Black,
+            fontStyle = FontStyle.Italic,
+            fontFamily = yellowtailFontFamily
+
+
         )
     }
 }
+
+
+
 @Composable
 fun GreetingImage(message: String, from: String, modifier: Modifier = Modifier) {
     val image = painterResource(R.drawable.christmastree)
@@ -95,7 +113,9 @@ fun BirthdayCardPreview() {
     HappyBirthdayTheme {
         GreetingImage(
             message = stringResource(R.string.happy_birthday_text),
-            from = stringResource(R.string.signature_text)
+            from = stringResource(R.string.signature_text),
+
+
         )
     }
 }
