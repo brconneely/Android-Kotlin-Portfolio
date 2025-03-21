@@ -16,7 +16,7 @@ Include the provided question for your exercise and your answer in the space pro
 
 |   **First Part ${\color{green}-- todo}$**    |    **Extension ${\color{green}-- todo}$**    |
 |:--------------------------------------------:|:--------------------------------------------:|
-| ![birthday part 1](./images/happybirthday.png) | ![birthday part 2](./images/quadrantsextension.png) |
+| ![birthday part 1](./images/happybirthday.png) | ![birthday part 2](./images/happybirthdayextension.png) |
 
 
 #### Question ####
@@ -37,7 +37,7 @@ Include the provided question for your exercise and your answer in the space pro
 
 |    **First Part ${\color{green}-- todo}$**    |    **Extension ${\color{green}-- todo}$**     |
 |:---------------------------------------------:|:---------------------------------------------:|
-| ![quadrants part 1](./images/quadrants.png) | ![quadrants part 2](./images/placeholder.jpg) |
+| ![quadrants part 1](./images/quadrants.png) | ![quadrants part 2](./images/quadrantsextension.png) |
 
 
 #### Question ####
