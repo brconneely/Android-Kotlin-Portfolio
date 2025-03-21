@@ -17,7 +17,7 @@ import androidx.core.view.WindowCompat
 
 private val DarkColorScheme = darkColorScheme(
     primary = SunOrange,
-    secondary = VenusRed,
+    secondary = JupiterRed,
     tertiary = MarsRed
 )
 

@@ -2,9 +2,11 @@
     <string name="app_name">Quadrants</string>
 
     <string name="first_planet">Sun</string>
-    <string name="second_planet">Venus</string>
+    <string name="second_planet">Jupiter</string>
     <string name="third_planet">Mars</string>
     <string name="fourth_planet">Saturn</string>
+    <string name="fifth_planet">Moon</string>
+   <string name="sixth_planet">Mercury</string>
 
 
 </resources>
