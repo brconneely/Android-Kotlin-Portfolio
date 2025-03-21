@@ -92,7 +92,7 @@ fun MainPage(modifier: Modifier = Modifier) {
             Quadrant(
                 title = stringResource(R.string.third_planet),
                 imageId = R.drawable.mars,
-                backgroundColor = Color(0xFF8C0032),
+                backgroundColor = Color(0xFFFF2922),
                 modifier = Modifier.weight(1f)
             )
             Quadrant(
