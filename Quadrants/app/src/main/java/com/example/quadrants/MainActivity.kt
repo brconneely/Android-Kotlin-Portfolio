@@ -41,7 +41,7 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun Quadrant(title: String, description: String, backgroundColor: Color, modifier:Modifier=Modifier) {
+fun Quadrant(title: String, imageResId: Int, backgroundColor: Color, modifier:Modifier=Modifier) {
     Column(
         modifier = modifier
             .fillMaxSize()
@@ -55,11 +55,6 @@ fun Quadrant(title: String, description: String, backgroundColor: Color, modifie
             modifier = Modifier.padding(bottom = 16.dp),
             fontWeight = FontWeight.Bold
         )
-        Text(
-            text = description,
-            modifier = Modifier.padding(16.dp),
-            textAlign = TextAlign.Justify
-        )
     }
 }
 
@@ -67,18 +62,18 @@ fun Quadrant(title: String, description: String, backgroundColor: Color, modifie
 
 @Composable
 fun MainPage(modifier: Modifier = Modifier) {
-    Column() {
+    Column {
         Row(modifier = Modifier.weight(1f))
         {
             Quadrant(
-                title = stringResource(R.string.first_title),
-                description = stringResource(R.string.first_description),
+                title = stringResource(R.string.first_planet),
+
                 backgroundColor = Color(0xFFEADDFF),
                 modifier = Modifier.weight(1f)
             )
             Quadrant(
-                title = stringResource(R.string.second_title),
-                description = stringResource(R.string.second_description),
+                title = stringResource(R.string.second_planet),
+
                 backgroundColor = Color(0xFFD0BCFF),
                 modifier = Modifier.weight(1f)
             )
@@ -87,14 +82,14 @@ fun MainPage(modifier: Modifier = Modifier) {
         Row(modifier = Modifier.weight(1f))
         {
             Quadrant(
-                title = stringResource(R.string.third_title),
-                description = stringResource(R.string.third_description),
+                title = stringResource(R.string.third_planet),
+
                 backgroundColor = Color(0xFFB69DF8),
                 modifier = Modifier.weight(1f)
             )
             Quadrant(
-                title = stringResource(R.string.fourth_title),
-                description = stringResource(R.string.fourth_description),
+                title = stringResource(R.string.fourth_planet),
+
                 backgroundColor = Color(0xFFF6EDFF),
                 modifier = Modifier.weight(1f)
             )
