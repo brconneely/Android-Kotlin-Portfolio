@@ -1,8 +1,8 @@
 <resources>
     <string name="app_name">Quadrants</string>
 
-    <string name="first_planet">The Sun</string>
-    <string name="second_planet">The Moon</string>
+    <string name="first_planet">Sun</string>
+    <string name="second_planet">Venus</string>
     <string name="third_planet">Mars</string>
     <string name="fourth_planet">Saturn</string>
 

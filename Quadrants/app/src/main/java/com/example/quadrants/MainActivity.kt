@@ -55,7 +55,7 @@ fun Quadrant(title: String, imageId: Int, backgroundColor: Color, modifier:Modif
         Image(
             painter = painterResource(id = imageId),
             contentDescription = null,
-            modifier = Modifier.size(50.dp)
+            modifier = Modifier.size(200.dp)
 
         )
         Text(
@@ -76,13 +76,13 @@ fun MainPage(modifier: Modifier = Modifier) {
             Quadrant(
                 title = stringResource(R.string.first_planet),
                 imageId = R.drawable.sun,
-                backgroundColor = Color(0xFFEADDFF),
+                backgroundColor = Color(0xFFFF5722),
                 modifier = Modifier.weight(1f)
             )
             Quadrant(
                 title = stringResource(R.string.second_planet),
                 imageId = R.drawable.venus,
-                backgroundColor = Color(0xFFD0BCFF),
+                backgroundColor = Color(0xFFFF9470),
                 modifier = Modifier.weight(1f)
             )
         }
@@ -92,13 +92,13 @@ fun MainPage(modifier: Modifier = Modifier) {
             Quadrant(
                 title = stringResource(R.string.third_planet),
                 imageId = R.drawable.mars,
-                backgroundColor = Color(0xFFB69DF8),
+                backgroundColor = Color(0xFF8C0032),
                 modifier = Modifier.weight(1f)
             )
             Quadrant(
                 title = stringResource(R.string.fourth_planet),
                 imageId = R.drawable.saturn,
-                backgroundColor = Color(0xFFF6EDFF),
+                backgroundColor = Color(0xFFC56648),
                 modifier = Modifier.weight(1f)
             )
         }
