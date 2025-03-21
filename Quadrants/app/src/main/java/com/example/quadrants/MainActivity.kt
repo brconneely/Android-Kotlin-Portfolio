@@ -18,6 +18,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -55,7 +56,7 @@ fun Quadrant(title: String, imageId: Int, backgroundColor: Color, modifier:Modif
         Image(
             painter = painterResource(id = imageId),
             contentDescription = null,
-            modifier = Modifier.size(200.dp)
+            modifier = Modifier.size(100.dp)
 
         )
         Text(
@@ -76,14 +77,14 @@ fun MainPage(modifier: Modifier = Modifier) {
             Quadrant(
                 title = stringResource(R.string.first_planet),
                 imageId = R.drawable.sun,
-                backgroundColor = Color(0xB9C5622D),
+                backgroundColor = colorResource(R.color.SunOrange),
                 modifier = Modifier.weight(1f)
             )
 
             Quadrant(
                 title = stringResource(R.string.third_planet),
                 imageId = R.drawable.mars,
-                backgroundColor = Color(0xBED3312C),
+                backgroundColor = colorResource(R.color.MarsRed),
                 modifier = Modifier.weight(1f)
             )
         }
@@ -93,13 +94,13 @@ fun MainPage(modifier: Modifier = Modifier) {
             Quadrant(
                 title = stringResource(R.string.second_planet),
                 imageId = R.drawable.jupiter,
-                backgroundColor = Color(0xFFFF9470),
+                backgroundColor = colorResource(R.color.JupiterRed),
                 modifier = Modifier.weight(1f)
             )
             Quadrant(
                 title = stringResource(R.string.fourth_planet),
                 imageId = R.drawable.saturn,
-                backgroundColor = Color(0xFFC56648),
+                backgroundColor = colorResource(R.color.SaturnOrange),
                 modifier = Modifier.weight(1f)
             )
         }
@@ -108,13 +109,13 @@ fun MainPage(modifier: Modifier = Modifier) {
             Quadrant(
                 title = stringResource(R.string.fifth_planet),
                 imageId = R.drawable.moon,
-                backgroundColor = Color(0xFFB2ACAC),
+                backgroundColor = colorResource(R.color.MoonWhite),
                 modifier = Modifier.weight(1f)
             )
             Quadrant(
                 title = stringResource(R.string.sixth_planet),
                 imageId = R.drawable.mercury,
-                backgroundColor = Color(0xFF6B6363),
+                backgroundColor = colorResource(R.color.MercuryGray),
                 modifier = Modifier.weight(1f)
             )
         }
