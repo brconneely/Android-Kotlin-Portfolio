@@ -63,6 +63,9 @@ fun AffirmationsApp() {
                 end = WindowInsets.safeDrawing.asPaddingValues().calculateEndPadding(layoutDirection),
             ),
         ) {
+        AffirmationList(
+            affirmationList = Datasource().loadAffirmations(),
+        )
     }
 }
 
