@@ -81,7 +81,7 @@ Include the provided question for your exercise and your answer in the space pro
 
 |     **First Part ${\color{green}-- todo}$**     |     **Extension ${\color{green}-- todo}$**      |
 |:-----------------------------------------------:|:-----------------------------------------------:|
-| ![affirmation part 1](./images/placeholder.jpg) | ![affirmation part 2](./images/placeholder.jpg) |
+| ![affirmation part 1](./images/affirmations.png) | ![affirmation part 2](./images/placeholder.jpg) |
 
 
 #### Question ####
