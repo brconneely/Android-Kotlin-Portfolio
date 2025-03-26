@@ -59,7 +59,7 @@ Include the provided question for your exercise and your answer in the space pro
 
 | **First Part ${\color{green}-- todo}$**  |  **Extension ${\color{green}-- todo}$**  |
 |:----------------------------------------:|:----------------------------------------:|
-| ![woof part 1](./images/placeholder.jpg) | ![woof part 2](./images/placeholder.jpg) |
+| ![woof part 1](./images/woof.png) | ![woof part 2](./images/placeholder.jpg) |
 
 
 #### Question ####
