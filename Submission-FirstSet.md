@@ -19,6 +19,7 @@ Include the provided question for your exercise and your answer in the space pro
 | ![birthday part 1](./images/happybirthday.png) | ![birthday part 2](./images/happybirthdayextension.png) |
 
 
+
 #### Question ####
 > *Please copy from the feedback branch when provided*
 >  
@@ -57,9 +58,9 @@ Include the provided question for your exercise and your answer in the space pro
 
 ### Woof ###
 
-| **First Part ${\color{green}-- todo}$**  |  **Extension ${\color{green}-- todo}$**  |
-|:----------------------------------------:|:----------------------------------------:|
-| ![woof part 1](./images/woof.png) | ![woof part 2](./images/placeholder.jpg) |
+| **First Part ${\color{green}-- todo}$**  |  **Extension ${\color{green}-- light}$**  |  **Extension ${\color{green}-- dark}$**  |
+|:----------------------------------------:|:----------------------------------------:|:----------------------------------------:|
+| ![woof part 1](./images/woof.png) | ![woof part 2](./images/wooflight.png) | ![woof part 3](./images/woofdark.png)
 
 
 #### Question ####
