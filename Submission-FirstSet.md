@@ -29,19 +29,18 @@ How would you test that your localised app worked as expected on the emulator?
 
 Please include a screenshot of the new version working as part of the answer.
 
-My own example with German language translation is shown below.
->  
->  
->  
-
 #### Answer ####
-> *Please provide your answer in this space*
-> 
-> 
-> 
-> 
 
+In order to make the app localised for the Spanish lanugage I added another strings.xml resource file and set its qualifier to be Spanish.
+I then took the strings from the english .xml file and translated them into Spanish.
+To make sure this worked, I went into the settings app on the emulator and set the preferred language to be Spanish.
+When I rebuilt the project and ran the app again, it showed the translated text as can be seen below:
+
+|   **Answer ${\color{green}-- screenshot}$**    |
+|:--------------------------------------------:|
+| ![question](./images/happybirthdayquestion.png) |
 ---
+
 ### Quadrants ###
 
 |    **First Part ${\color{green}-- todo}$**    |    **Extension ${\color{green}-- todo}$**     |
