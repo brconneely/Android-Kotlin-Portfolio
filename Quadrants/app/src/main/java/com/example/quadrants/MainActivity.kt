@@ -25,6 +25,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.quadrants.ui.theme.QuadrantsTheme
+import android.content.res.Configuration
+import androidx.compose.ui.platform.LocalConfiguration
+
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -71,6 +74,9 @@ fun Quadrant(title: String, imageId: Int, backgroundColor: Color, modifier:Modif
 
 @Composable
 fun MainPage(modifier: Modifier = Modifier) {
+    val screenOrientation = LocalConfiguration.current
+    val portrait = screenOrientation.orientation == Configuration.ORIENTATION_PORTRAIT
+
     Column {
         Row(modifier = Modifier.weight(1f))
         {
