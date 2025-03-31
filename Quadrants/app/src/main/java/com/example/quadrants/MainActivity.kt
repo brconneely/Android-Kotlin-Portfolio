@@ -140,22 +140,20 @@ fun MainPage(modifier: Modifier = Modifier) {
                     backgroundColor = colorResource(R.color.MarsRed),
                     modifier = Modifier.weight(1f)
                 )
-            }
-            Row(modifier = Modifier.weight(1f)) {
                 Quadrant(
                     title = stringResource(R.string.second_planet),
                     imageId = R.drawable.jupiter,
                     backgroundColor = colorResource(R.color.JupiterRed),
                     modifier = Modifier.weight(1f)
                 )
+            }
+            Row(modifier = Modifier.weight(1f)) {
                 Quadrant(
                     title = stringResource(R.string.fourth_planet),
                     imageId = R.drawable.saturn,
                     backgroundColor = colorResource(R.color.SaturnOrange),
                     modifier = Modifier.weight(1f)
                 )
-            }
-            Row(modifier = Modifier.weight(1f)) {
                 Quadrant(
                     title = stringResource(R.string.fifth_planet),
                     imageId = R.drawable.moon,
@@ -168,11 +166,11 @@ fun MainPage(modifier: Modifier = Modifier) {
                     backgroundColor = colorResource(R.color.MercuryGray),
                     modifier = Modifier.weight(1f)
                 )
+                }
+
             }
         }
     }
-}
-
 
 @Preview(showBackground = true)
 @Composable
