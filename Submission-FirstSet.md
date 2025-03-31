@@ -21,7 +21,15 @@ Include the provided question for your exercise and your answer in the space pro
 
 
 #### Question ####
-> *Please copy from the feedback branch when provided*
+The Birthday/Christmas Example is localised to the English language. What changes would need to be done to make this app localised for the Spanish language.
+
+https://developer.android.com/guide/topics/resources/localization
+
+How would you test that your localised app worked as expected on the emulator?
+
+Please include a screenshot of the new version working as part of the answer.
+
+My own example with German language translation is shown below.
 >  
 >  
 >  
