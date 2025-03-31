@@ -14,7 +14,7 @@ Include the provided question for your exercise and your answer in the space pro
 
 ### Happy Birthday ###
 
-|   **First Part ${\color{green}-- todo}$**    |    **Extension ${\color{green}-- todo}$**    |
+|   **First Part ${\color{blue}-- completed}$**    |    **Extension ${\color{blue}-- completed}$**    |
 |:--------------------------------------------:|:--------------------------------------------:|
 | ![birthday part 1](./images/happybirthday.png) | ![birthday part 2](./images/happybirthdayextension.png) |
 
@@ -36,14 +36,14 @@ I then took the strings from the english .xml file and translated them into Span
 To make sure this worked, I went into the settings app on the emulator and set the preferred language to be Spanish.
 When I rebuilt the project and ran the app again, it showed the translated text as can be seen below:
 
-|   **Answer ${\color{green}-- screenshot}$**    |
+|   **Answer ${\color{blue}-- completed}$**    |
 |:--------------------------------------------:|
 | ![question](./images/happybirthdayquestion.png) |
 ---
 
 ### Quadrants ###
 
-|    **First Part ${\color{green}-- todo}$**    |    **Extension ${\color{green}-- todo}$**     |
+|    **First Part ${\color{blue}-- completed}$**    |    **Extension ${\color{blue}-- completed}$**     |
 |:---------------------------------------------:|:---------------------------------------------:|
 | ![quadrants part 1](./images/quadrants.png) | ![quadrants part 2](./images/quadrantsextension.png) |
 
@@ -68,7 +68,7 @@ To further demonstrate your knowledge of the answer - include a screenshot of a 
 
 ### Woof ###
 
-| **First Part ${\color{green}-- todo}$**  |  **Extension ${\color{green}-- light}$**  |  **Extension ${\color{green}-- dark}$**  |
+| **First Part ${\color{blue}-- completed}$**  |  **Extension ${\color{blue}-- light}$**  |  **Extension ${\color{blue}-- dark}$**  |
 |:----------------------------------------:|:----------------------------------------:|:----------------------------------------:|
 | ![woof part 1](./images/woof.png) | ![woof part 2](./images/wooflight.png) | ![woof part 3](./images/woofdark.png)
 
@@ -99,7 +99,7 @@ Please add an additional commit to your woof branch and include a screenshot sim
 
 ### Affirmations ###
 
-|     **First Part ${\color{green}-- todo}$**     |     **Extension ${\color{green}-- todo}$**      |
+|     **First Part ${\color{blue}-- completed}$**     |     **Extension ${\color{green}-- todo}$**      |
 |:-----------------------------------------------:|:-----------------------------------------------:|
 | ![affirmation part 1](./images/affirmations.png) | ![affirmation part 2](./images/placeholder.jpg) |
 
