@@ -25,9 +25,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.quadrants.ui.theme.QuadrantsTheme
-import android.content.res.Configuration
 import androidx.compose.ui.platform.LocalConfiguration
-
+import android.content.res.Configuration
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -51,8 +50,8 @@ fun Quadrant(title: String, imageId: Int, backgroundColor: Color, modifier:Modif
     Column(
         modifier = modifier
             .fillMaxSize()
-            .background(backgroundColor)
-            .padding(16.dp),
+            .background(backgroundColor),
+
         verticalArrangement = Arrangement.Center,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
@@ -75,66 +74,110 @@ fun Quadrant(title: String, imageId: Int, backgroundColor: Color, modifier:Modif
 @Composable
 fun MainPage(modifier: Modifier = Modifier) {
     val screenOrientation = LocalConfiguration.current
-    val portrait = screenOrientation.orientation == Configuration.ORIENTATION_PORTRAIT
+    val screenPortrait = screenOrientation.orientation == Configuration.ORIENTATION_PORTRAIT
 
-    Column {
-        Row(modifier = Modifier.weight(1f))
-        {
-            Quadrant(
-                title = stringResource(R.string.first_planet),
-                imageId = R.drawable.sun,
-                backgroundColor = colorResource(R.color.SunOrange),
-                modifier = Modifier.weight(1f)
-            )
+    if (screenPortrait) {
+        Column {
+            Row(modifier = Modifier.weight(1f))
+            {
+                Quadrant(
+                    title = stringResource(R.string.first_planet),
+                    imageId = R.drawable.sun,
+                    backgroundColor = colorResource(R.color.SunOrange),
+                    modifier = Modifier.weight(1f)
+                )
 
-            Quadrant(
-                title = stringResource(R.string.third_planet),
-                imageId = R.drawable.mars,
-                backgroundColor = colorResource(R.color.MarsRed),
-                modifier = Modifier.weight(1f)
-            )
+                Quadrant(
+                    title = stringResource(R.string.third_planet),
+                    imageId = R.drawable.mars,
+                    backgroundColor = colorResource(R.color.MarsRed),
+                    modifier = Modifier.weight(1f)
+                )
+            }
+            Row(modifier = Modifier.weight(1f))
+            {
+                Quadrant(
+                    title = stringResource(R.string.second_planet),
+                    imageId = R.drawable.jupiter,
+                    backgroundColor = colorResource(R.color.JupiterRed),
+                    modifier = Modifier.weight(1f)
+                )
+                Quadrant(
+                    title = stringResource(R.string.fourth_planet),
+                    imageId = R.drawable.saturn,
+                    backgroundColor = colorResource(R.color.SaturnOrange),
+                    modifier = Modifier.weight(1f)
+                )
+            }
+            Row(modifier = Modifier.weight(1f))
+            {
+                Quadrant(
+                    title = stringResource(R.string.fifth_planet),
+                    imageId = R.drawable.moon,
+                    backgroundColor = colorResource(R.color.MoonWhite),
+                    modifier = Modifier.weight(1f)
+                )
+                Quadrant(
+                    title = stringResource(R.string.sixth_planet),
+                    imageId = R.drawable.mercury,
+                    backgroundColor = colorResource(R.color.MercuryGray),
+                    modifier = Modifier.weight(1f)
+                )
+            }
         }
-
-        Row(modifier = Modifier.weight(1f))
-        {
-            Quadrant(
-                title = stringResource(R.string.second_planet),
-                imageId = R.drawable.jupiter,
-                backgroundColor = colorResource(R.color.JupiterRed),
-                modifier = Modifier.weight(1f)
-            )
-            Quadrant(
-                title = stringResource(R.string.fourth_planet),
-                imageId = R.drawable.saturn,
-                backgroundColor = colorResource(R.color.SaturnOrange),
-                modifier = Modifier.weight(1f)
-            )
-        }
-        Row(modifier = Modifier.weight(1f))
-        {
-            Quadrant(
-                title = stringResource(R.string.fifth_planet),
-                imageId = R.drawable.moon,
-                backgroundColor = colorResource(R.color.MoonWhite),
-                modifier = Modifier.weight(1f)
-            )
-            Quadrant(
-                title = stringResource(R.string.sixth_planet),
-                imageId = R.drawable.mercury,
-                backgroundColor = colorResource(R.color.MercuryGray),
-                modifier = Modifier.weight(1f)
-            )
+    } else {
+        Column {
+            Row(modifier = Modifier.weight(1f)) {
+                Quadrant(
+                    title = stringResource(R.string.first_planet),
+                    imageId = R.drawable.sun,
+                    backgroundColor = colorResource(R.color.SunOrange),
+                    modifier = Modifier.weight(1f)
+                )
+                Quadrant(
+                    title = stringResource(R.string.third_planet),
+                    imageId = R.drawable.mars,
+                    backgroundColor = colorResource(R.color.MarsRed),
+                    modifier = Modifier.weight(1f)
+                )
+            }
+            Row(modifier = Modifier.weight(1f)) {
+                Quadrant(
+                    title = stringResource(R.string.second_planet),
+                    imageId = R.drawable.jupiter,
+                    backgroundColor = colorResource(R.color.JupiterRed),
+                    modifier = Modifier.weight(1f)
+                )
+                Quadrant(
+                    title = stringResource(R.string.fourth_planet),
+                    imageId = R.drawable.saturn,
+                    backgroundColor = colorResource(R.color.SaturnOrange),
+                    modifier = Modifier.weight(1f)
+                )
+            }
+            Row(modifier = Modifier.weight(1f)) {
+                Quadrant(
+                    title = stringResource(R.string.fifth_planet),
+                    imageId = R.drawable.moon,
+                    backgroundColor = colorResource(R.color.MoonWhite),
+                    modifier = Modifier.weight(1f)
+                )
+                Quadrant(
+                    title = stringResource(R.string.sixth_planet),
+                    imageId = R.drawable.mercury,
+                    backgroundColor = colorResource(R.color.MercuryGray),
+                    modifier = Modifier.weight(1f)
+                )
+            }
         }
     }
 }
 
 
-
-
 @Preview(showBackground = true)
 @Composable
 fun QuadrantsPreview() {
-    QuadrantsTheme {
-        MainPage()
+QuadrantsTheme {
+MainPage()
     }
 }
