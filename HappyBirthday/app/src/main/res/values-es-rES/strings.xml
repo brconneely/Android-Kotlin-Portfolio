@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Happy Birthday</string>
-    <string name="happy_birthday_text">Merry Christmas</string>
-    <string name="signature_text">From Leeds Beckett Computing</string>
+    <string name="app_name">Feliz Cumpleaños</string>
+    <string name="happy_birthday_text">¡Feliz navidad!</string>
+    <string name="signature_text">De Leeds Beckett Computing</string>
 </resources>
