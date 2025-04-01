@@ -57,12 +57,10 @@ For this question, please provide an answer indicating how this would be done us
 
 To further demonstrate your knowledge of the answer - include a screenshot of a modified version of your quadrants to handle a 3x2 to 2x3 switch. Add as a final commit to your quadrants branch.
 
-#### Answer ####
-> *Please provide your answer in this space*
-> 
-> 
-> 
-> 
+#### Screenshots ####
+|   **Unmodified Layout ${\color{blue}-- completed}$**    |    **Modified Layout ${\color{blue}-- completed}$**    |
+|:--------------------------------------------:|:--------------------------------------------:|
+| ![birthday part 1](./images/quadrantsunmodified.png) | ![birthday part 2](./images/quadrantsmodified.png) |
 
 ---
 
