@@ -57,6 +57,10 @@ For this question, please provide an answer indicating how this would be done us
 
 To further demonstrate your knowledge of the answer - include a screenshot of a modified version of your quadrants to handle a 3x2 to 2x3 switch. Add as a final commit to your quadrants branch.
 
+#### Answer ####
+While working through this excerise I found that using a 2x3 layout felt more balanced than a 3x2, mainly because it provided better spacing for both the images and the text, but also because it looked more visually appealing. Since users typically expect layouts in apps to adjust automatically when they turn their device, I used Jetpack Compose's LocalConfiguration.current.orientation from androidx.compose.ui.platform to detect screen orientation and adjust the layout dynamically. When in portrait, the layout is arranged as three rows with two columns each (3x2) and when rotated to landscape, it switches to two rows with three columns each (2x3). I did this by checking the screen orientation with LocalConfiguration.current.orientation and by using an if-else statement to switch between both the 3x2 and 2x3 layout. I’ve included screenshots of both the original and modified layouts below and I’ve committed the changes to my main-quadrants branch.
+
+
 #### Screenshots ####
 |   **Unmodified Layout ${\color{blue}-- completed}$**    |    **Modified Layout ${\color{blue}-- completed}$**    |
 |:--------------------------------------------:|:--------------------------------------------:|
