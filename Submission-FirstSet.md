@@ -95,7 +95,7 @@ Please add an additional commit to your woof branch and include a screenshot sim
 
 #### Answer ####
 
-To achieve the pressed state effect that removes the dropped shadow from the card, I used the ElevatedCard composable from the Material 3 API. I then set the defaultElevation for the raised shadow and the pressedElevation to 0.dp to completely remove the shadow when the card is pressed. This way, the card has a raised shadow when it's not pressed and no shadow when it is. I then added border modifier that adds a gray, 3.dp border when pressed.
+To achieve the pressed state effect that removes the dropped shadow from the card, I used the ElevatedCard composable from the Material 3 API. I then set the defaultElevation for the raised shadow and the pressedElevation to 0.dp to completely remove the shadow when the card is pressed. This way, the card has a raised shadow when it's not pressed and no shadow when it is. I then added a border modifier that adds a gray, 3.dp border when pressed.
 
 | **Standard Card ${\color{blue}-- completed}$**  |  **Pressed State ${\color{blue}-- completed}$**  |  **Pressed State with Border ${\color{blue}-- completed}$**  |
 |:----------------------------------------:|:----------------------------------------:|:----------------------------------------:|
