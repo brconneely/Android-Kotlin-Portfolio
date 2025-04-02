@@ -22,6 +22,9 @@ import androidx.activity.compose.setContent
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.border
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -30,7 +33,6 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
-import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CenterAlignedTopAppBar
 import androidx.compose.material3.ElevatedCard
@@ -40,9 +42,11 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.painterResource
@@ -101,14 +105,24 @@ fun DogItem(
     dog: Dog,
     modifier: Modifier = Modifier
     ) {
+    val pressTracker = remember { MutableInteractionSource() }
+    val pressState = pressTracker.collectIsPressedAsState().value
+
     ElevatedCard(
         onClick = {},
         modifier = Modifier.padding(dimensionResource(id = R.dimen.padding_small))
-            .fillMaxWidth(),
+            .fillMaxWidth()
+            .border(
+                width = if (pressState) 3.dp
+                else 0.dp,
+                color = if (pressState) Color.Gray
+                else Color.Transparent
+            ),
             elevation = CardDefaults.elevatedCardElevation(
             defaultElevation = 8.dp,
             pressedElevation = 0.dp
-         )
+         ),
+            interactionSource = pressTracker
     ) {
         Row(
             modifier = Modifier.padding(dimensionResource(id = R.dimen.padding_small))
@@ -137,21 +151,10 @@ fun DogIcon(
             .clip(MaterialTheme.shapes.small),
         contentScale = ContentScale.Crop,
         painter = painterResource(dogIcon),
-
-        // Content Description is not needed here - image is decorative, and setting a null content
-        // description allows accessibility services to skip this element during navigation.
-
         contentDescription = null
     )
 }
 
-/**
- * Composable that displays a dog's name and age.
- *
- * @param dogName is the resource ID for the string of the dog's name
- * @param dogAge is the Int that represents the dog's age
- * @param modifier modifiers to set to this composable
- */
 @Composable
 fun DogInformation(
     @StringRes dogName: Int,
@@ -197,9 +200,6 @@ fun WoofTopAppBar(modifier: Modifier = Modifier){
     )
 }
 
-/**
- * Composable that displays what the UI of the app looks like in light theme in the design tab.
- */
 @Preview
 @Composable
 fun WoofPreview() {
