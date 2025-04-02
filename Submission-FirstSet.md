@@ -96,8 +96,10 @@ Please add an additional commit to your woof branch and include a screenshot sim
 > 
 > 
 > 
+| **Standard Card ${\color{blue}-- completed}$**  |  **Pressed State ${\color{blue}-- completed}$**  |  **Pressed State with Border ${\color{blue}-- completed}$**  |
+|:----------------------------------------:|:----------------------------------------:|:----------------------------------------:|
+| ![standardcard](./images/woofnotpressed.png) | ![woof part 2](./images/woofpressed.png) | ![woof part 3](./images/woofpressedborder.png)
 
----
 
 ### Affirmations ###
 
