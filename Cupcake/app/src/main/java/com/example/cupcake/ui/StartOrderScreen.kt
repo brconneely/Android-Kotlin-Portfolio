@@ -75,24 +75,23 @@ fun StartOrderScreen(
             )
             Spacer(modifier = Modifier.height(dimensionResource(R.dimen.padding_small)))
         }
-        Row(modifier = Modifier.weight(1f, false)) {
-            Column(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(
-                    dimensionResource(id = R.dimen.padding_medium)
+        Column(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(
+                   dimensionResource(id = R.dimen.padding_medium)
                 )
             ) {
                 quantityOptions.forEach { item ->
                     SelectQuantityButton(
                         labelResourceId = item.first,
-                        onClick = { onNextButtonClicked(item.second) }
+                        onClick = { onNextButtonClicked(item.second) },
+                        modifier = Modifier.fillMaxWidth(),
                     )
                 }
             }
         }
     }
-}
 
 /**
  * Customizable button composable that displays the [labelResourceId]
