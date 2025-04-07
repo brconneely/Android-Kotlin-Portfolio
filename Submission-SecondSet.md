@@ -15,9 +15,15 @@ Include the provided question for your exercise and your answer in the space pro
 
 ### Cupcake ###
 
-|   **First Part ${\color{green}-- todo}$**   |   **Extension ${\color{green}-- todo}$**    |
-|:-------------------------------------------:|:-------------------------------------------:|
-| ![cupcake part 1](./images/placeholder.jpg) | ![cupcake part 2](./images/placeholder.jpg) |
+|                  **Screen 1**                  |                  **Screen 2**                  |            **Screen 3**      |                  **Screen 4**                  |
+|:----------------------------------------------:|:----------------------------------------------:|:----------------------------------:|:----------------------------------------:|
+| ![cupcake screen shot](../images/ccone.png) | ![cupcake screen shot](../images/cctwo.png) | ![cupcake screen shot](../images/ccthree.png) | ![cupcake screen shot](../images/ccfour.png) |
+
+
+
+|   **Extension ${\color{green}-- todo}$**    |
+|:-------------------------------------------:|
+|  ![cupcake part 2](./images/placeholder.jpg) |
 
 
 #### Question ####
