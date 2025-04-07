@@ -17,7 +17,7 @@ Include the provided question for your exercise and your answer in the space pro
 
 |                  **Screen 1**                  |                  **Screen 2**                  |            **Screen 3**      |                  **Screen 4**                  |
 |:----------------------------------------------:|:----------------------------------------------:|:----------------------------------:|:----------------------------------------:|
-| ![cupcake screen shot](../images/ccone.png) | ![cupcake screen shot](../images/cctwo.png) | ![cupcake screen shot](../images/ccthree.png) | ![cupcake screen shot](../images/ccfour.png) |
+| ![cupcake screen shot](./images/ccone.png) | ![cupcake screen shot](./images/cctwo.png) | ![cupcake screen shot](./images/ccthree.png) | ![cupcake screen shot](./images/ccfour.png) |
 
 
 
