@@ -51,8 +51,8 @@ fun DiceRollerApp() {
 
 @Preview
 @Composable
-fun DiceWithButtonAndImage(modifier: Modifier = Modifier){
-    var result by remember { mutableStateOf(1)}
+fun DiceWithButtonAndImage(modifier: Modifier = Modifier) {
+    var result by remember { mutableStateOf(1) }
     var result2 by remember { mutableStateOf(1) }
     val imageResource = when (result) {
         1 -> R.drawable.dice_1
@@ -70,7 +70,7 @@ fun DiceWithButtonAndImage(modifier: Modifier = Modifier){
         5 -> R.drawable.dice_5
         else -> R.drawable.dice_6
     }
-    Column (
+    Column(
         modifier = modifier,
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
@@ -87,9 +87,15 @@ fun DiceWithButtonAndImage(modifier: Modifier = Modifier){
         }
 
 
-        Button(onClick = {result = (1..6).random() }) {
+        Button(onClick = {
+            result = (1..6).random()
+            result2 = (1..6).random()
+        }) {
             Text(stringResource(R.string.roll))
         }
-
+        if (result == result2) {
+            Spacer(modifier = Modifier.height(16.dp))
+            Text(text = "You rolled a double $result")
+        }
     }
-    }
+}
