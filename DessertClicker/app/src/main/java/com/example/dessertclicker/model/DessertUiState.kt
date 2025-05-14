@@ -1,0 +1,12 @@
+package com.example.dessertclicker.model
+
+import androidx.annotation.DrawableRes
+
+class DessertUiState {
+    data class DessertUiState(
+        val revenue: Int = 0,
+        val dessertsSold: Int = 0,
+        @DrawableRes val currentDessertImageId: Int = 0,
+        val currentDessertPrice: Int = 0
+    )
+}
