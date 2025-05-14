@@ -41,7 +41,7 @@ fun DiceRollerApp() {
     )
 }
 
-
+@Preview
 @Composable
 fun DiceWithButtonAndImage(modifier: Modifier = Modifier){
     Column (
