@@ -26,4 +26,16 @@ class DessertViewModel : ViewModel() {
             )
         }
     }
+
+    private fun determineDessertIndex(dessertsSold: Int): Int {
+        var dessertIndex = 0
+        for (index in Datasource.dessertList.indices) {
+            if (dessertsSold >= Datasource.dessertList[index].startProductionAmount) {
+                dessertIndex = index
+            } else {
+                break
+            }
+        }
+        return dessertIndex
+    }
 }
