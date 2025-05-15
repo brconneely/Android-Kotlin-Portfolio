@@ -132,7 +132,7 @@ To allow the MarsPhoto app to acess data from an external API, 'android.permissi
 
 |      **Missing Internet Permission Crash in Logcat**       |
 |:--------------------------------------------------:|
-| ![ErrorMsg](./logcatinternet) |
+| ![ErrorMsg](./images/logcatinternet) |
 
 ---
 
