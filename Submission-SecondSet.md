@@ -106,9 +106,9 @@ The main design pattern used here is the ViewModel pattern, which is used to kee
 
 ### MarsPhoto ###
 
-|    **First Part ${\color{green}-- todo}$**    |    **Extension ${\color{green}-- todo}$**     |
+|    **First Part ${\color{blue}-- completed}$**    |    **Extension ${\color{green}-- todo}$**     |
 |:---------------------------------------------:|:---------------------------------------------:|
-| ![marsphoto part 1](./images/placeholder.jpg) | ![marsphoto part 2](./images/placeholder.jpg) |
+| ![marsphoto part 1](./images/marscl.png) | ![marsphoto part 2](./images/placeholder.jpg) |
 
 
 #### Question ####
@@ -128,11 +128,11 @@ Finally as part of this question – the manifest file will have an IntentFilter
 Please expand on the purpose of this
 
 #### Answer ####
-> *Please provide your answer in this space*
-> 
-> 
-> 
-> 
+To allow the MarsPhoto app to acess data from an external API, 'android.permission.INTERNET' would need to be added to the manifest file. If this permission is missing then the app will still compile, but it will crash at runtime when attempting to connect to the internet and throw a fatal exception with the message 'missing internet permissions?' as can be seen in the below screenshot:
+
+|      **Missing Internet Permission Crash in Logcat**       |
+|:--------------------------------------------------:|
+| ![ErrorMsg](./logcatinternet) |
 
 ---
 
