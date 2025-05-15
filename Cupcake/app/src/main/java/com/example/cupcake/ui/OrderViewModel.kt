@@ -66,6 +66,7 @@ class OrderViewModel : ViewModel() {
         }
     }
 
+
     /**
      * Set the [pickupDate] for this order's state and update the price
      */
@@ -74,6 +75,19 @@ class OrderViewModel : ViewModel() {
             currentState.copy(
                 date = pickupDate,
                 price = calculatePrice(pickupDate = pickupDate)
+            )
+        }
+    }
+    fun setTopping(topping: String, pricePerCupcake: Double) {
+        _uiState.update { currentState ->
+            currentState.copy(
+                topping = topping,
+                toppingPrice = pricePerCupcake,
+                price = calculatePrice(
+                    quantity = currentState.quantity,
+                    pickupDate = currentState.date,
+                    toppingPrice = pricePerCupcake
+                )
             )
         }
     }
@@ -90,7 +104,8 @@ class OrderViewModel : ViewModel() {
      */
     private fun calculatePrice(
         quantity: Int = _uiState.value.quantity,
-        pickupDate: String = _uiState.value.date
+        pickupDate: String = _uiState.value.date,
+        toppingPrice: Double = _uiState.value.toppingPrice
     ): String {
         var calculatedPrice = quantity * PRICE_PER_CUPCAKE
         // If the user selected the first option (today) for pickup, add the surcharge

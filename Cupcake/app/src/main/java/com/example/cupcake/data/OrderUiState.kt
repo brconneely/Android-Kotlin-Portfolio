@@ -26,6 +26,11 @@ data class OrderUiState(
     val flavor: String = "",
     /** Selected date for pickup (such as "Jan 1") */
     val date: String = "",
+
+    val topping: String = "",
+
+    val toppingPrice: Double = 0.0,
+
     /** Total price for the order */
     val price: String = "",
     /** Available pickup dates for the order*/
