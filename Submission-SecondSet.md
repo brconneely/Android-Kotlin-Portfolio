@@ -91,11 +91,16 @@ What design patterns are being used here.
 (Please note that if you have not completed the extension to DessertClicker - you can use MarsPhoto ViewModel as the case study for the question)
 
 #### Answer ####
-> *Please provide your answer in this space*
-> 
-> 
-> 
-> 
+A ViewModel class instance is created using viewModel so that it isn’t lost when the screen is rotated or the activity is recreated, keeping any stored state consistent across configuration changes. If the ViewModel was created directly with DessertViewModel, it would not be retained, and all stored values would be reset. This behaviour can be seen using the debugger, as when viewModel is used, the same instance remains even if the device is rotated. If created manually, a different instance would appear instead.
+
+The screenshot below shows the DessertViewModel instance in the debugger using viewModel. When the device is rotated, the same memory address is kept, showing that the ViewModel is not recreated and the state is preserved.
+
+|      **ViewModel Memory Address**       |
+|:--------------------------------------------------:|
+| ![Portrait](./images/vmmemadd.png) |
+
+
+The main design pattern used here is the ViewModel pattern, which is used to keep the app’s logic separate from the UI. The app also follows the Observer pattern, as the UI automatically updates whenever the data in the ViewModel changes.
 
 ---
 
