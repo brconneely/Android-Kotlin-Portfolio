@@ -42,9 +42,9 @@ Another method from the NavController class that is used in the Cupcake app is '
 ---
 ### DiceRoller ###
 
-|    **First Part ${\color{green}-- todo}$**     |     **Extension ${\color{green}-- todo}$**     |
+|    **First Part ${\color{blue}-- completed}$**     |     **Extension ${\color{blue}-- completed}$**     |
 |:----------------------------------------------:|:----------------------------------------------:|
-| ![diceroller part 1](./images/placeholder.jpg) | ![diceroller part 2](./images/placeholder.jpg) |
+| ![diceroller part 1](./images/dicerollercl.png) | ![diceroller part 2](./images/dicerollerext.png) |
 
 
 #### Question ####
