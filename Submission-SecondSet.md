@@ -55,11 +55,13 @@ What may cause this Bundle to change in DiceRoller?
 In your own implementation of DiceRoller, are you using this Bundle in anyway. Please note that depending on how you have approached DiceRoller will determine the correct response to this section.
 
 #### Answer ####
-> *Please provide your answer in this space*
-> 
-> 
-> 
-> 
+The savedInstanceState: Bundle? parameter in the onCreate method is used to restore an activity's previous state if it is being reset or destroyed, which is most common during events like when the user rotates their device or tabs out of the application. When the app is first launched, savedInstanceState will be null due to there being no previous state to restore, which can be confirmed by setting a breakpoint on the onCreate method. When the app pauses during debugging, the Variables tab in the debugger will show savedInstanceState = null, which confirms that no data is present.
+
+In my own implementation of DiceRoller, I used the rememberSaveable function to store the dice values. This meant that as the state is being stored and restored using the savedInstanceState bundle, the dice values would persist correctly even after a orientation change. 
+
+|      **Setting Breakpoint**       |       **savedInstanceState**       |
+|:--------------------------------------------------:|:--------------------------------------------------:|
+| ![Setting Breakpoint](./images/breakpoint.png) | ![savedInstanceState](./images/sisnull.png) |
 
 ---
 
