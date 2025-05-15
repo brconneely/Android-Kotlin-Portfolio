@@ -57,6 +57,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 enum class CupcakeScreen(@StringRes val title: Int) {
     Start(title = R.string.app_name),
     Flavor(title = R.string.choose_flavor),
+    Topping(title = R.string.choose_topping),
     Pickup(title = R.string.choose_pickup_date),
     Summary(title = R.string.order_summary)
 }
@@ -133,12 +134,41 @@ fun CupcakeApp(
                 val context = LocalContext.current
                 SelectOptionScreen(
                     subtotal = uiState.price,
-                    onNextButtonClicked = {navController.navigate(CupcakeScreen.Pickup.name)},
+                    onNextButtonClicked = {navController.navigate(CupcakeScreen.Topping.name)},
                     onCancelButtonClicked = {
                         cancelOrderAndNavigateToStart(viewModel, navController)
                                             },
                     options = DataSource.flavors.map { id -> context.resources.getString(id) },
                     onSelectionChanged = { viewModel.setFlavor(it) },
+                    modifier = Modifier.fillMaxHeight()
+                )
+            }
+            composable(route = CupcakeScreen.Topping.name) {
+                val toppingOptions = listOf(
+                    "Plain",
+                    "Cherry - $0.30 per Cupcake",
+                    "Powdered Sugar - $0.30 per Cupcake",
+                    "Sprinkles - $0.50 per Cupcake"
+                )
+                SelectOptionScreen(
+                    subtotal = uiState.price,
+                    onNextButtonClicked = {
+                        navController.navigate(CupcakeScreen.Pickup.name)
+                    },
+                    onCancelButtonClicked = {
+                        cancelOrderAndNavigateToStart(viewModel, navController)
+                    },
+                    options = toppingOptions,
+                    onSelectionChanged = { selected ->
+                        val pricePerCupcake = when (selected) {
+                            "Plain" -> 0.0
+                            "Cherry - $0.30 per Cupcake" -> 0.30
+                            "Powdered Sugar - $0.30 per Cupcake" -> 0.30
+                            "Sprinkles - $0.50 per Cupcake" -> 0.50
+                            else -> 0.0
+                        }
+                        viewModel.setTopping(selected, pricePerCupcake)
+                    },
                     modifier = Modifier.fillMaxHeight()
                 )
             }
