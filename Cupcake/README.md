@@ -39,7 +39,7 @@ in the calculated price.
 
 |                  **Screen 1**                  |                  **Screen 2**                  |                    **Screen 3**                    |                    **Screen 4**                     |                    **Screen 5**                     |
 |:----------------------------------------------:|:----------------------------------------------:|:--------------------------------------------------:|:---------------------------------------------------:|:---------------------------------------------------:|
-| ![cupcake screen shot](../images/cupcake1.png) | ![cupcake screen shot](../images/cupcake2.png) | ![cupcake screen shot](../images/cupcake-ext1.png) | ![cupcake screen shot](../images/cupcake-ext1b.png) | ![cupcake screen shot](../images/cupcake-ext1a.png) |
+| ![cupcake screen shot](../images/cupcake1ext.png) | ![cupcake screen shot](../images/cupcake2ext.png) | ![cupcake screen shot](../images/cupcakeext3.png) | ![cupcake screen shot](../images/cupcakeext4.png) | ![cupcake screen shot](../images/cupcake5ext.png) |
 
 
 ---
