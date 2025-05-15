@@ -34,11 +34,10 @@ Which other method(s) in this parent class is/are used to move between the other
 
 
 #### Answer ####
-> *Please provide your answer in this space*
-> 
-> 
-> 
-> 
+Within the Cupcake app, NavHostController is used to handle the screen navigation, and it does this by extending the NavController class, which is where the popBackStack method comes from.
+This method is used in the app to return to the start screen when the user cancels their order, for example by calling navController.popBackStack. 
+
+Another method from the NavController class that is used in the Cupcake app is 'navigate', which is called to move between each screen by passing the appropriate route name. For example, after selecting a quantity on the start screen, the app uses navController.nvaigate(CupcakeScreen.Flavor.name) to go to the Flavour screen. The same method is used to move through the rest of the page order, like from flavour to topping and so on. These route names match the ones defined in NavHost where all the screens are linked to a composable function. 
 
 ---
 ### DiceRoller ###
