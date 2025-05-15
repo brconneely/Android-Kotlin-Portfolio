@@ -73,7 +73,7 @@ In my own implementation of DiceRoller, I used the rememberSaveable function to 
 
 |      **Extension Portrait ${\color{blue}-- completed}$**       |       **Extension Landscape ${\color{blue}-- completed}$**       |
 |:--------------------------------------------------:|:--------------------------------------------------:|
-| ![Extension Portrait](./images/portraittwo.png) | ![Extension Landscape](./images/landscapetwo.png) |
+| ![Extension Portrait](./images/portraittwo.png) | ![Extension Landscape](./images/landscape2.png) |
 
 
 
