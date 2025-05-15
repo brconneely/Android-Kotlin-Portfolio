@@ -67,9 +67,14 @@ In my own implementation of DiceRoller, I used the rememberSaveable function to 
 
 ### DessertClicker ###
 
-|      **First Part ${\color{green}-- todo}$**       |       **Extension ${\color{green}-- todo}$**       |
+|      **Portrait ${\color{blue}-- completed}$**       |       **Landscape ${\color{blue}-- completed}$**       |
 |:--------------------------------------------------:|:--------------------------------------------------:|
-| ![dessertclicker part 1](./images/placeholder.jpg) | ![dessertclicker part 2](./images/placeholder.jpg) |
+| ![Portrait](./images/portraitone.png) | ![Landscape](./images/landscapeone.png) |
+
+|      **Extension Portrait ${\color{blue}-- completed}$**       |       **Extension Landscape ${\color{blue}-- completed}$**       |
+|:--------------------------------------------------:|:--------------------------------------------------:|
+| ![Extension Portrait](./images/portraittwo.png) | ![Extension Landscape](./images/landscapetwo.png) |
+
 
 
 #### Question ####
