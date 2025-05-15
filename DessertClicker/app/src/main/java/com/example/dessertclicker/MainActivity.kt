@@ -66,6 +66,7 @@ import com.example.dessertclicker.model.Dessert
 import com.example.dessertclicker.ui.theme.DessertClickerTheme
 import androidx.lifecycle.viewmodel.compose.viewModel
 
+
 private const val TAG = "MainActivity"
 
 class MainActivity : ComponentActivity() {
@@ -117,33 +118,6 @@ class MainActivity : ComponentActivity() {
 
 }
 
-
-/**
- * Determine which dessert to show.
- */
-fun determineDessertToShow(
-    desserts: List<Dessert>,
-    dessertsSold: Int
-): Dessert {
-    var dessertToShow = desserts.first()
-    for (dessert in desserts) {
-        if (dessertsSold >= dessert.startProductionAmount) {
-            dessertToShow = dessert
-        } else {
-            // The list of desserts is sorted by startProductionAmount. As you sell more desserts,
-            // you'll start producing more expensive desserts as determined by startProductionAmount
-            // We know to break as soon as we see a dessert who's "startProductionAmount" is greater
-            // than the amount sold.
-            break
-        }
-    }
-
-    return dessertToShow
-}
-
-/**
- * Share desserts sold information using ACTION_SEND intent
- */
 private fun shareSoldDessertsInformation(intentContext: Context, dessertsSold: Int, revenue: Int) {
     val sendIntent = Intent().apply {
         action = Intent.ACTION_SEND
@@ -168,11 +142,12 @@ private fun shareSoldDessertsInformation(intentContext: Context, dessertsSold: I
 }
 
 @Composable
-private fun DessertClickerApp(){
+private fun DessertClickerApp() {
     val viewModel: DessertViewModel = viewModel()
     val dessertUiState by viewModel.dessertUiState.collectAsState()
 
-      Scaffold(
+
+    Scaffold(
         topBar = {
             val intentContext = LocalContext.current
             DessertClickerAppBar(
@@ -181,8 +156,7 @@ private fun DessertClickerApp(){
                         intentContext = intentContext,
                         dessertsSold = dessertUiState.dessertsSold,
                         revenue = dessertUiState.revenue
-                    )
-                },
+                    )},
                 modifier = Modifier
                     .fillMaxWidth()
                     .background(MaterialTheme.colorScheme.primary)
@@ -193,7 +167,9 @@ private fun DessertClickerApp(){
             revenue = dessertUiState.revenue,
             dessertsSold = dessertUiState.dessertsSold,
             dessertImageId = dessertUiState.currentDessertImageId,
-            onDessertClicked = {},
+            onDessertClicked = {
+                viewModel.onDessertClicked()
+            },
             modifier = Modifier.padding(contentPadding)
         )
     }

@@ -9,7 +9,12 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 
 class DessertViewModel : ViewModel() {
-    private val _dessertUiState = MutableStateFlow(DessertUiState())
+    private val _dessertUiState = MutableStateFlow(
+        DessertUiState(
+            currentDessertImageId = Datasource.dessertList[0].imageId,
+            currentDessertPrice = Datasource.dessertList[0].price
+        )
+    )
     val dessertUiState: StateFlow<DessertUiState> = _dessertUiState.asStateFlow()
 
     fun onDessertClicked() {
