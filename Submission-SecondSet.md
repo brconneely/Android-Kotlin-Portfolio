@@ -23,7 +23,7 @@ Include the provided question for your exercise and your answer in the space pro
 
 |                  **Screen 1**                  |                  **Screen 2**                  |                    **Screen 3**                    |                    **Screen 4**                     |                    **Screen 5**                     |
 |:----------------------------------------------:|:----------------------------------------------:|:--------------------------------------------------:|:---------------------------------------------------:|:---------------------------------------------------:|
-| ![cupcake screen shot](../images/cupcake1ext.png) | ![cupcake screen shot](../images/cupcake2ext.png) | ![cupcake screen shot](../images/cupcake3ext.png) | ![cupcake screen shot](../images/cupcake4ext.png) | ![cupcake screen shot](../images/cupcake5ext.png) |
+| ![cupcake screen shot](./images/cupcake1ext.png) | ![cupcake screen shot](./images/cupcake2ext.png) | ![cupcake screen shot](./images/cupcake3ext.png) | ![cupcake screen shot](./images/cupcake4ext.png) | ![cupcake screen shot](./images/cupcake5ext.png) |
 
 
 
