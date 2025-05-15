@@ -57,7 +57,7 @@ In your own implementation of DiceRoller, are you using this Bundle in anyway. P
 #### Answer ####
 The savedInstanceState: Bundle? parameter in the onCreate method is used to restore an activity's previous state if it is being reset or destroyed, which is most common during events like when the user rotates their device or tabs out of the application. When the app is first launched, savedInstanceState will be null due to there being no previous state to restore, which can be confirmed by setting a breakpoint on the onCreate method. When the app pauses during debugging, the Variables tab in the debugger will show savedInstanceState = null, which confirms that no data is present.
 
-In my own implementation of DiceRoller, I used the rememberSaveable function to store the dice values. This meant that as the state is being stored and restored using the savedInstanceState bundle, the dice values would persist correctly even after a orientation change. 
+In my own implementation of DiceRoller, I used the rememberSaveable function to store the dice values. This meant that as the state is being stored and restored using the savedInstanceState bundle, the dice values would persist correctly even after an orientation change. 
 
 |      **Setting Breakpoint**       |       **savedInstanceState**       |
 |:--------------------------------------------------:|:--------------------------------------------------:|
@@ -93,7 +93,7 @@ What design patterns are being used here.
 #### Answer ####
 A ViewModel class instance is created using viewModel so that it isn’t lost when the screen is rotated or the activity is recreated, keeping any stored state consistent across configuration changes. If the ViewModel was created directly with DessertViewModel, it would not be retained, and all stored values would be reset. This behaviour can be seen using the debugger, as when viewModel is used, the same instance remains even if the device is rotated. If created manually, a different instance would appear instead.
 
-The screenshot below shows the DessertViewModel instance in the debugger using viewModel. When the device is rotated, the same memory address is kept, showing that the ViewModel is not recreated and the state is preserved.
+The screenshot below shows the DessertViewModel instance in the debugger using viewModel. When the device is rotated, the same memory address is kept (23912), showing that the ViewModel is not recreated and the state is preserved.
 
 |      **ViewModel Memory Address**       |
 |:--------------------------------------------------:|
